@@ -2,7 +2,7 @@
 
 面向 **sing-box v1.12 / v1.13 / v1.14.10+** 与 **v2rayN v7.25.6+**（sing-box 内核模式）的现代 JSON 配置模板与兼容性检测脚本。彻底修复升级新版后常见的 `geoip/geosite is deprecated`、旧版 `dns-out` 及入站 `sniff` 废弃报错。
 
-> 最近核验：`2026-12-22` · 适配 `sing-box v1.14.10` / `v2rayN v7.25.6`
+> 最近核验：`2026-12-23` · 适配 `sing-box v1.14.10` / `v2rayN v7.25.6`
 
 ## 目录结构
 
