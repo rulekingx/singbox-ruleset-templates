@@ -2,18 +2,20 @@
 
 面向 **sing-box v1.12 / v1.13 / v1.14.10+** 与 **v2rayN v7.25.6+**（sing-box 内核模式）的现代 JSON 配置模板与兼容性检测脚本。彻底修复升级新版后常见的 `geoip/geosite is deprecated`、旧版 `dns-out` 及入站 `sniff` 废弃报错。
 
-> 最近核验：`2026-12-23` · 适配 `sing-box v1.14.10` / `v2rayN v7.25.6`
+> 最近核验：`2026-12-24` · 适配 `sing-box v1.14.10` / `v2rayN v7.25.6`
 
 ## 目录结构
 
 ```text
 singbox-ruleset-templates/
 ├── templates/
-│   ├── singbox-1.14-tun-ai.json      # TUN 虚拟网卡 + FakeIP 防泄漏 + 原生 .srs + AI 独立分流模板
+│   ├── singbox-1.14-tun-ai.json       # TUN 虚拟网卡 + FakeIP 防泄漏 + 原生 .srs + AI 独立分流模板
 │   └── singbox-1.14-mixed-simple.json # 轻量本地混合端口 (127.0.0.1:7890) 桌面端极简模板
 ├── scripts/
-│   └── validate-config.mjs           # Node.js 兼容性检查脚本（一键排查 1.12+ 废弃字段）
-└── LICENSE                           # MIT License
+│   └── validate-config.mjs            # Node.js 兼容性检查脚本（一键排查 1.12+ 废弃字段）
+├── docs/
+│   └── v2rayn-7.25-singbox-core.md    # v2rayN v7.25.6 双核配置与真连接 -1 ms 排查笔记
+└── LICENSE                            # MIT License
 ```
 
 ## 核心迁移要点（sing-box 1.12+ → 1.14.10）
