@@ -1,8 +1,8 @@
 # sing-box 1.14+ & v2rayN 7.x 原生 .srs 规则集配置模板
 
-面向 **sing-box v1.12 / v1.13 / v1.14.10+** 与 **v2rayN v7.25.6+**（sing-box 内核模式）的现代 JSON 配置模板与兼容性检测脚本。彻底修复升级新版后常见的 `geoip/geosite is deprecated`、旧版 `dns-out` 及入站 `sniff` 废弃报错。
+面向 **sing-box v1.12 / v1.13 / v1.14.11+** 与 **v2rayN v7.25.6+**（sing-box 内核模式）的现代 JSON 配置模板与兼容性检测脚本。彻底修复升级新版后常见的 `geoip/geosite is deprecated`、旧版 `dns-out` 及入站 `sniff` 废弃报错。
 
-> 最近核验：`2026-12-24` · 适配 `sing-box v1.14.10` / `v2rayN v7.25.6`
+> 最近核验：`2026-12-28` · 适配 `sing-box v1.14.11` / `v2rayN v7.25.6`
 
 ## 目录结构
 
@@ -42,6 +42,6 @@ node scripts/validate-config.mjs templates/singbox-1.14-tun-ai.json
 
 ## 相关技术文档与配套仓库
 
-- **sing-box v1.14.10** `.srs` 迁移指南与排错文档：[sing-box.site](https://sing-box.site/) · [规则集迁移详解](https://sing-box.site/articles/rule-set-migration)
+- **sing-box v1.14.11** `.srs` 迁移指南与排错文档：[sing-box.site](https://sing-box.site/) · [规则集迁移详解](https://sing-box.site/articles/rule-set-migration)
 - **v2rayN v7.25.6** 双核（Xray + sing-box）配置与真连接排查：[v2rayn.icu](https://v2rayn.icu/) · [真连接延迟 -1 排查](https://v2rayn.icu/articles/real-ping-minus-one-timeout-fix)
 - 如果你使用 **FlClash / Clash Verge Rev / Bettbox** 等 Mihomo 内核客户端，可参考：[rulekingx/mihomo-ai-rules](https://github.com/rulekingx/mihomo-ai-rules)
